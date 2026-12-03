@@ -7,3 +7,7 @@ lab06/fine_tuning/
 
 .Ds_Store
 lab07/docs
+
+*.env
+!lab09/requirements.txt
+__pycache__/
